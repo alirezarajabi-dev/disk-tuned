@@ -19,6 +19,13 @@ Version 1.1 for Windows 10 and 11, about 2 MB.
 
 It also has light and dark modes, eight color themes, and you can pause or stop the count at any time.
 
+## Screenshots
+<p>
+<img src="screenshots/1-home.png" width="420" alt="Home">
+<img src="screenshots/2-free-up-space.png" width="420" alt="Free Up Space, what is safe to clean">
+<img src="screenshots/3-your-choice.png" width="420" alt="Free Up Space, your choice and look for yourself">
+</p>
+
 ## Safety
 Cleaning only works in a short, fixed list of Windows and browser folders. In temporary folders it keeps anything from the last 7 days, anything that is open, and anything that holds a document, photo, video, song or archive. If it isn't sure about a file, it keeps it.
 
