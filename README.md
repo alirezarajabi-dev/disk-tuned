@@ -22,6 +22,7 @@ It also has light and dark modes, eight color themes, and you can pause or stop 
 ## Screenshots
 <p>
 <img src="screenshots/1-home.png" width="420" alt="Home">
+<img src="screenshots/4-folders.png" width="420" alt="Folders">
 <img src="screenshots/2-free-up-space.png" width="420" alt="Free Up Space, what is safe to clean">
 <img src="screenshots/3-your-choice.png" width="420" alt="Free Up Space, your choice and look for yourself">
 </p>
