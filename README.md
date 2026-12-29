@@ -1,6 +1,6 @@
-<img src="images/disk-tuned-robot.png" width="110" align="right" alt="Disk Tuned">
-
 # Disk Tuned
+
+<img src="images/disk-tuned-robot.png" width="110" align="right" alt="Disk Tuned">
 
 See what's filling your disk.
 
